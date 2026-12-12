@@ -2,8 +2,8 @@
 - name: Prepare
   hosts: all
   vars:
-    pgvillage_yum_repo: https://repo.pgvillage.org/yum/v0.3.8
-    pgvillage_apt_repo: https://repo.pgvillage.org/apt/v0.0.4
+    pgvillage_yum_repo: https://repo.pgvillage.org/yum/stable
+    pgvillage_apt_repo: https://repo.pgvillage.org/apt/stable
     cert_dir: /etc/pki/rustfs
   tasks:
     - name: Install openssl
